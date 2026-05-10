@@ -1,0 +1,59 @@
+.wrap {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.65), transparent);
+  opacity: 0.35;
+  animation: drift 18s ease-in-out infinite;
+}
+
+.particle:nth-child(1) {
+  left: 8%;
+  top: 18%;
+  animation-delay: 0s;
+}
+
+.particle:nth-child(2) {
+  left: 22%;
+  top: 62%;
+  animation-delay: 2s;
+}
+
+.particle:nth-child(3) {
+  left: 78%;
+  top: 28%;
+  animation-delay: 4s;
+}
+
+.particle:nth-child(4) {
+  left: 88%;
+  top: 72%;
+  animation-delay: 1s;
+}
+
+.particle:nth-child(5) {
+  left: 52%;
+  top: 12%;
+  animation-delay: 3.5s;
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(12px, -22px, 0);
+    opacity: 0.55;
+  }
+}

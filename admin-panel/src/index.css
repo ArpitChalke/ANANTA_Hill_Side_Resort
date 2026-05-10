@@ -1,0 +1,322 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #faf7f2;
+  color: #2d2d2d;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.appShell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.appShellWide {
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.loginCard {
+  width: min(400px, 100%);
+  background: #fffdf8;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(91, 70, 54, 0.08);
+}
+
+.loginCard h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+}
+
+.muted {
+  color: #6b7280;
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+}
+
+.loginCard label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.loginCard input {
+  padding: 0.65rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  font-size: 1rem;
+}
+
+.loginCard button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #c9a227;
+  background: linear-gradient(
+    135deg,
+    rgba(212, 175, 55, 0.2),
+    rgba(229, 192, 123, 0.15)
+  );
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.error {
+  color: #b45309;
+  font-size: 0.85rem;
+}
+
+.dashboard {
+  width: min(1100px, 100%);
+}
+
+.dashHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashHeader h1 {
+  margin: 0 0 0.25rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tab {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: #fffdf8;
+  cursor: pointer;
+}
+
+.tab.active {
+  border-color: #c9a227;
+  background: rgba(212, 175, 55, 0.12);
+}
+
+.banner {
+  padding: 0.65rem 0.85rem;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.formGrid {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #fffdf8;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 8px;
+}
+
+.formGrid h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.formGrid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.formGrid input,
+.formGrid textarea,
+.formGrid select {
+  padding: 0.55rem 0.65rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  font-family: inherit;
+}
+
+.formActions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.formGrid button {
+  padding: 0.55rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #c9a227;
+  background: rgba(212, 175, 55, 0.15);
+  cursor: pointer;
+}
+
+.ghost {
+  border: 1px solid rgba(107, 114, 128, 0.4) !important;
+  background: transparent !important;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: #fffdf8;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.table th,
+.table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  background: rgba(212, 175, 55, 0.08);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  font-size: 0.8rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: #fffdf8;
+  cursor: pointer;
+}
+
+.subTabs {
+  margin-top: 0.35rem;
+}
+
+.resToolbar {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.resToolbar button {
+  padding: 0.55rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #c9a227;
+  background: rgba(212, 175, 55, 0.15);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.auditNote {
+  font-size: 0.82rem;
+  color: #6b7280;
+  margin: 0 0 1rem;
+  max-width: 720px;
+  line-height: 1.55;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(45, 45, 45, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 1000;
+}
+
+.modalCard {
+  background: #fffdf8;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 8px;
+  padding: 1.5rem;
+  width: min(480px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 24px 80px rgba(91, 70, 54, 0.15);
+}
+
+.modalCard h2 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+}
+
+.modalForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.modalForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+}
+
+.modalForm input,
+.modalForm select,
+.modalForm textarea {
+  padding: 0.45rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  font-family: inherit;
+}
+
+.modalForm .fullWidth {
+  grid-column: span 2;
+}
+
+.modalActions {
+  grid-column: span 2;
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 0.5rem;
+}
+
+.modalActions button {
+  padding: 0.55rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #c9a227;
+  background: rgba(212, 175, 55, 0.15);
+  cursor: pointer;
+}

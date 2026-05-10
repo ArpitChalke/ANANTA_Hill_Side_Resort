@@ -1,0 +1,18 @@
+:root {
+  --pearl-white: #faf7f2;
+  --warm-ivory: #f8f4ee;
+  --soft-cream: #fff9f2;
+  --champagne-white: #fffdf8;
+  --metallic-gold: #d4af37;
+  --royal-gold: #c9a227;
+  --champagne-gold: #e5c07b;
+  --warm-bronze: #b68d40;
+  --rich-brown: #5b4636;
+  --elegant-gray: #6b7280;
+  --deep-charcoal: #2d2d2d;
+  --font-serif-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-serif-alt: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', 'Inter', system-ui, sans-serif;
+  --header-height: 88px;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}

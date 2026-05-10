@@ -1,0 +1,58 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 850;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5rem 8vw;
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(18px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: visibility 0.4s;
+}
+
+.overlayOpen {
+  pointer-events: auto;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 1.75rem;
+  right: 8vw;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(255, 253, 248, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--rich-brown);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.link {
+  font-family: var(--font-serif-display);
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  color: var(--rich-brown);
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.footerNote {
+  margin-top: 3rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--warm-bronze);
+  opacity: 0;
+}

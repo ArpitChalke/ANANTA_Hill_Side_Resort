@@ -1,0 +1,11 @@
+export { default as HeroSection } from './HeroSection.jsx';
+export { default as AboutSection } from './AboutSection.jsx';
+export { default as RoomsSection } from './RoomsSection.jsx';
+export { default as DiningSection } from './DiningSection.jsx';
+export { default as ServicesSection } from './ServicesSection.jsx';
+export { default as GallerySection } from './GallerySection.jsx';
+export { default as ExperienceSection } from './ExperienceSection.jsx';
+export { default as TestimonialsSection } from './TestimonialsSection.jsx';
+export { default as OffersSection } from './OffersSection.jsx';
+export { default as ReservationSection } from './ReservationSection.jsx';
+export { default as ContactSection } from './ContactSection.jsx';

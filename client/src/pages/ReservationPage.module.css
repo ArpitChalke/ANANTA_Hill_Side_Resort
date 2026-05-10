@@ -1,0 +1,23 @@
+.page {
+  min-height: 100vh;
+}
+
+.backBar {
+  width: min(1180px, 92vw);
+  margin: 0 auto;
+  padding: calc(var(--header-height) + 1rem) 0 0;
+}
+
+.backLink {
+  display: inline-block;
+  font-family: var(--font-serif-alt);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--warm-bronze);
+  transition: color 0.35s var(--ease-luxury);
+}
+
+.backLink:hover {
+  color: var(--rich-brown);
+}
